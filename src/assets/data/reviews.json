@@ -1,0 +1,103 @@
+{
+    "averageRating": 5.0,
+    "totalReviews": 12,
+    "reviews": [
+      {
+        "id": 1,
+        "name": "Nan Mogh",
+        "rating": 5,
+        "date": "3 months ago",
+        "text": "I just passed my G test on first attempt and couldn’t be happier! Adina was incredibly patient, supportive, and clear in her teaching. She helped me build both skill and confidence behind the wheel. Highly recommend Roots Driving School!",
+        "verified": true
+      },
+      {
+        "id": 2,
+        "name": "Izzah Khan",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "Great experience with Roots Driving School, especially with my instructor Adina! She explained concepts clearly and accommodated my student schedule. I passed my G2 with ease—even with a very tough tester!",
+        "verified": true
+      },
+      {
+        "id": 3,
+        "name": "Meghan Almeida",
+        "rating": 5,
+        "date": "5 months ago",
+        "text": "I started as a very anxious driver, but just one lesson with Sunila changed that. She was kind and incredibly patient, and I felt comfortable behind the wheel. I even passed on my first try!",
+        "verified": true
+      },
+      {
+        "id": 4,
+        "name": "Permandeep Singh",
+        "rating": 5,
+        "date": "8 months ago",
+        "text": "Amazing experience. Miss Adina was friendly, patient, and helpful. She broke parking down into simple steps and I passed my G2 on the first try. Prices are great and student-friendly—highly recommended!",
+        "verified": true
+      },
+      {
+        "id": 5,
+        "name": "Farah Rahim",
+        "rating": 5,
+        "date": "7 months ago",
+        "text": "After two other driving schools, someone referred me to Roots. The instructors were exceptionally knowledgeable and supportive. They helped me build confidence and I passed my test on the first attempt.",
+        "verified": true
+      },
+      {
+        "id": 6,
+        "name": "Fatima Asif",
+        "rating": 5,
+        "date": "9 months ago",
+        "text": "Roots Driving School is amazing. Thanks to their informative and patient lessons, I passed both my G2 and G licenses on the first try. Professional and truly committed to students’ success.",
+        "verified": true
+      },
+      {
+        "id": 7,
+        "name": "Aasiya Mazkoor",
+        "rating": 5,
+        "date": "11 months ago",
+        "text": "Excellent experience throughout my G2 process. Adina ensured I was well-prepared for any situation and explained everything clearly. From online learning to in-car practice, everything went smoothly. Highly recommend!",
+        "verified": true
+      },
+      {
+        "id": 8,
+        "name": "Esther Róquez",
+        "rating": 5,
+        "date": "11 months ago",
+        "text": "Adina was incredibly patient and kind! I passed my G successfully and confidently. I’ll recommend her and Roots Driving School to anyone willing to learn and pass!",
+        "verified": true
+      },
+      {
+        "id": 9,
+        "name": "Rameen Luqman",
+        "rating": 5,
+        "date": "6 months ago",
+        "text": "Fantastic experience learning from Ms. Adina. She is very patient and gives clear instructions. I struggled with parking and turning, but her guidance boosted my confidence. Highly recommend for anyone going for their G2!",
+        "verified": true
+      },
+      {
+        "id": 10,
+        "name": "Fatima Safdar",
+        "rating": 5,
+        "date": "3 months ago",
+        "text": "I took lessons with Roots and they have amazing instructors. Within a short time they prepared me really well and I passed with flying colors. Highly recommended!",
+        "verified": true
+      },
+      {
+        "id": 11,
+        "name": "Evonny Panton",
+        "rating": 5,
+        "date": "4 months ago",
+        "text": "Great experience with Roots! My instructor Adina made me feel comfortable with driving and was very kind throughout.",
+        "verified": true
+      },
+      {
+        "id": 12,
+        "name": "Arish Adnan",
+        "rating": 5,
+        "date": "5 months ago",
+        "text": "Amazing experience with Roots Driving School. The instructors are skilled, patient, friendly, and knowledgeable. They helped me pass my G2—highly recommend for new drivers.",
+        "verified": true
+      }
+    ]
+  }
+  
